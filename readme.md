@@ -18,7 +18,7 @@ Be aware that this is intended to work with Hugo (gohugo.io), so it uses hugo si
 ## Installation
 
 1. Download dh2w.sh wherever you want.
-2. `chmod u+x ./dh2w.sh`
+2. `chmod u+x dh2w.sh`
 3. Execute
 
 
