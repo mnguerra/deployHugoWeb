@@ -1,4 +1,4 @@
-# deployhugo2web
+# DeployHugo2Web (dh2w)
 
 ## Overview
 
@@ -10,18 +10,23 @@ We're supposing we are happy with our new brand generated site, and so in the re
 
 In case we have any folder in the remote host uploades via ftp, for any other reason (be it files, photos, whatever) and we don't want to loose it, put those folders in the exclude options of the script.
 
+It also has an option for pushing commits to github of the modified site content.
+
+Be aware that this is intended to work with Hugo (gohugo.io), so it uses hugo site folder structure.
 
 
 ## Installation
 
-1. Download deployhugo2web.sh wherever you want.
-2. `chmod u+x ./deployhugo2web.sh`
+1. Download dh2w.sh wherever you want.
+2. `chmod u+x ./dh2w.sh`
 3. Execute
 
 
 ## Usage
 
-`$ ./deployhugo2web`
+`$ dh2w.sh [-gh]`
+
+-gh push commits to github
 
 
 ## Copyright and License
