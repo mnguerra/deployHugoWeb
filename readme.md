@@ -10,7 +10,7 @@ We're supposing we are happy with our new brand generated site, and so in the re
 
 In case we have any folder in the remote host uploades via ftp, for any other reason (be it files, photos, whatever) and we don't want to loose it, put those folders in the exclude options of the script.
 
-It also has an option for pushing commits to github of the modified site content.
+It also has an option for pushing commits to github of the modified site content, and also adding a comment.
 
 Be aware that this is intended to work with Hugo (gohugo.io), so it uses hugo site folder structure.
 
@@ -24,9 +24,10 @@ Be aware that this is intended to work with Hugo (gohugo.io), so it uses hugo si
 
 ## Usage
 
-`$ dh2w.sh [-gh]`
+`$ dh2w.sh [-gh]  [-m "message"]`
 
 -gh push commits to github
+-m "message" push with specific "message" to github
 
 
 ## Copyright and License
