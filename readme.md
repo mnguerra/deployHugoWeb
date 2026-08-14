@@ -8,7 +8,7 @@ Once generated, it uses rsync to upload all the generated site to a remote host.
 
 We're supposing we are happy with our new brand generated site, and so in the remote host we're deleting old content, we just only want a clean site.
 
-In case we have any folder in the remote host uploades via ftp, for any other reason (be it files, photos, whatever) and we don't want to loose it, put those folders in the exclude options of the script.
+In case we have any folder in the remote host uploades via ftp, for any other reason (be it files, photos, whatever) and we don't want to loose it, put those folders in the exclude options of the script (EXCLUDE_DIRS variable)
 
 It also has an option for pushing commits to github of the modified site content, and also adding a comment.
 
@@ -28,6 +28,8 @@ Be aware that this is intended to work with Hugo (gohugo.io), so it uses hugo si
 
 -gh push commits to github
 -m "message" push with specific "message" to github
+
+If there is no changes to commit on github, you should run the script without -gh parameter, just for publishing the site.
 
 
 ## Copyright and License
