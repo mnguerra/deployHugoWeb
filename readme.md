@@ -24,10 +24,15 @@ Be aware that this is intended to work with Hugo (gohugo.io), so it uses hugo si
 
 ## Usage
 
-`$ dh2w.sh [-gh]  [-m "message"]`
+`$ dh2w.sh [ -h | -gh (-m "message")`
 
--gh push commits to github
--m "message" push with specific "message" to github
+### Parameter explanation
+
+- -h  shows help
+- -gh push commits to github
+- -m  "message" push with specific "message" to github
+  - If no message is given there's a default text.
+  - Parameter -m goes always with -gh.
 
 If there is no changes to commit on github, you should run the script without -gh parameter, just for publishing the site.
 
